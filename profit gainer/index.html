@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profit Gainer Trading</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1437182761167167');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1437182761167167&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background:linear-gradient(140deg,#000000,#0d0d0d);
+color:white;
+text-align:center;
+}
+
+/* Logo */
+
+.logo{
+
+width:110px;
+height:110px;
+border-radius:50%;
+margin-top:20px;
+box-shadow:0 0 25px gold;
+
+}
+
+/* Glass Box */
+
+.box{
+
+margin:20px;
+padding:25px;
+
+background:rgba(255,255,255,0.05);
+
+border-radius:20px;
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 0 40px rgba(0,0,0,0.8);
+
+}
+
+h1{
+
+color:gold;
+margin:5px;
+font-size:28px;
+
+}
+
+.text{
+
+line-height:27px;
+color:#ddd;
+font-size:17px;
+
+}
+
+/* Buttons */
+
+.btn{
+
+display:block;
+
+width:90%;
+
+max-width:320px;
+
+margin:18px auto;
+
+padding:16px;
+
+border-radius:40px;
+
+font-size:18px;
+
+font-weight:700;
+
+text-decoration:none;
+
+color:black;
+
+background:gold;
+
+box-shadow:0 0 15px gold;
+
+}
+
+
+/* Timer */
+
+.timer{
+
+font-size:22px;
+
+margin-top:10px;
+
+color:gold;
+
+font-weight:700;
+
+}
+
+
+/* Counter */
+
+.counter{
+
+font-size:18px;
+
+margin-top:10px;
+
+color:#aaa;
+
+}
+
+
+/* Popup */
+
+.popup{
+
+position:fixed;
+
+bottom:20px;
+
+left:20px;
+
+background:black;
+
+padding:12px 18px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px gold;
+
+font-size:14px;
+
+display:none;
+
+}
+
+
+/* Slider */
+
+.slide{
+
+width:90%;
+
+max-width:300px;
+
+border-radius:15px;
+
+margin-top:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<img src="profit.jpg" class="logo">
+
+
+<div class="box">
+
+
+<h1>Profit Gainer Trading</h1>
+
+
+<div class="text">
+
+📈 Daily Free Trading Signals<br><br>
+
+🔥 High Accuracy Setup<br><br>
+
+✔ Banknifty Signals<br>
+✔ Nifty Signals<br>
+✔ Live Market Updates<br><br>
+
+Join Fast Limited Seats 🚀
+
+</div>
+
+
+<div class="timer">
+
+Redirecting in <span id="time">15</span> sec
+
+</div>
+
+
+<img id="slide" class="slide"
+src="https://i.imgur.com/2DhmtJ4.jpeg">
+
+
+
+<a href="https://t.me/+vkUhiYxOKjpjOTg1"
+onclick="subscribe1()"
+class="btn">
+
+JOIN TELEGRAM FREE
+
+</a>
+
+
+
+<a href="https://t.me/+vkUhiYxOKjpjOTg1"
+onclick="subscribe2()"
+class="btn">
+
+GET DAILY SIGNALS
+
+</a>
+
+
+
+<div class="counter">
+
+🔥 <span id="count">2456</span> Traders Joined
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="popup" id="popup">
+
+Rahul Joined
+
+</div>
+
+
+
+<script>
+
+
+/* Subscribe Button 1 */
+
+function subscribe1(){
+
+fbq('track','Subscribe',{
+value:0,
+currency:'INR'
+});
+
+setTimeout(function(){
+
+window.location.href="https://t.me/+vkUhiYxOKjpjOTg1";
+
+},500);
+
+}
+
+
+/* Subscribe Button 2 */
+
+function subscribe2(){
+
+fbq('track','Subscribe',{
+value:0,
+currency:'INR'
+});
+
+setTimeout(function(){
+
+window.location.href="https://t.me/+vkUhiYxOKjpjOTg1";
+
+},500);
+
+}
+
+
+/* TIMER REDIRECT */
+
+var time=15;
+
+setInterval(function(){
+
+time--;
+
+document.getElementById("time").innerHTML=time;
+
+if(time==0){
+
+fbq('track','Subscribe',{
+value:0,
+currency:'INR'
+});
+
+setTimeout(function(){
+
+window.location.href="https://t.me/+vkUhiYxOKjpjOTg1";
+
+},500);
+
+}
+
+},1000);
+
+
+
+/* COUNTER */
+
+var count=2456;
+
+setInterval(function(){
+
+count++;
+
+document.getElementById("count").innerHTML=count;
+
+},4000);
+
+
+
+/* POPUP */
+
+var names=["Rahul","Amit","Vikas","Rohit","Sumit","Arjun","Raj"];
+
+setInterval(function(){
+
+var name=names[Math.floor(Math.random()*names.length)];
+
+document.getElementById("popup").innerHTML=
+
+name+" Joined Telegram";
+
+document.getElementById("popup").style.display="block";
+
+setTimeout(function(){
+
+document.getElementById("popup").style.display="none";
+
+},3000);
+
+},6000);
+
+
+
+/* SLIDER */
+
+var images=[
+
+"https://i.imgur.com/2DhmtJ4.jpeg",
+"https://i.imgur.com/Jh8Q7bH.jpeg",
+"https://i.imgur.com/VQJvF2V.jpeg"
+
+];
+
+var i=0;
+
+setInterval(function(){
+
+i++;
+
+if(i>=images.length)i=0;
+
+document.getElementById("slide").src=images[i];
+
+},3000);
+
+
+
+</script>
+
+
+
+</body>
+</html>
